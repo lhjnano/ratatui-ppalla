@@ -16,7 +16,7 @@ ratatui-ppalla = { path = "../ratatui-ppalla" }
 ratatui = { workspace = true }
 crossterm = { workspace = true }
 clap = { workspace = true }
-toml = "0.8"
+toml = "1.1"
 serde = { workspace = true }
 
 [[bin]]
